@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaskFlow Lite</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>TaskFlow Lite</h1>
+    <p>Pregled i dodavanje projektnih zadataka</p>
+  </header>
+
+  <main>
+    <div class="prviRed">
+    <!-- Brojači: upisujte vrednosti u elemente sa id-jevima ispod -->
+    <section aria-label="Statistika zadataka" class="stats">
+      <div class="stat"><span class="stat-label">Ukupno zadataka</span> <br><strong style="font-size: 4vh; color: blue;" id="stat-total">0</strong></div>
+      <div class="stat"><span class="stat-label">U toku</span> <br><strong style="font-size: 4vh; color: blue;" id="stat-active">0</strong></div>
+      <div class="stat"><span class="stat-label">Završeno</span> <br><strong style="font-size: 4vh; color: blue;" id="stat-done">0</strong></div>
+    </section>
+
+    <!-- Pretraga i filteri -->
+    <section aria-label="Pretraga i filteri" class="filters">
+      <div class="field">
+        <label style="font-size: 3vh; color: blue;" for="search">Pretraga (naslov ili opis)</label> <br>
+        <input type="search" id="search" placeholder="Unesite pojam...">
+      </div>
+      <div class="field">
+        <label style="font-size: 3vh; color: blue;" for="filter-category">Kategorija</label> <br>
+        <select id="filter-category">
+          <option value="">Sve</option>
+          <option value="Frontend">Frontend</option>
+          <option value="Backend">Backend</option>
+          <option value="UI/UX">UI/UX</option>
+        </select>
+      </div>
+      <div class="field">
+        <label style="font-size: 3vh; color: blue;" for="filter-status">Status</label> <br>
+        <select id="filter-status">
+          <option value="">Svi</option>
+          <option value="U toku">U toku</option>
+          <option value="Završeno">Završeno</option>
+        </select>
+      </div>
+    </section>
+    </div>
+    
+
+    <!-- Lista zadataka: kartice dodajete iz JavaScript-a u #task-list -->
+    <section aria-label="Lista zadataka">
+      <p id="load-error" role="alert" hidden>Zadaci nisu mogli da se učitaju.</p>
+      <div id="task-list" class="task-grid"></div>
+      <div id="empty-state" hidden>
+        <p>Nema zadataka koji odgovaraju zadatim kriterijumima</p>
+        <button type="button" id="reset-filters">Poništi filtere</button>
+      </div>
+    </section>
+
+    
+    <!-- Forma za novi zadatak -->
+    <section aria-label="Novi zadatak" id="noviZad">
+      <h2 style="color: blue;">Novi zadatak</h2>
+      <form id="task-form" novalidate>
+
+        <!-- prvi deo -->
+        <div style="display: inline-flex;">
+        <div class="field">
+          <label for="title">Naslov</label>
+          <input type="text" id="title" name="title">
+          <small class="error" data-error-for="title"></small>
+        </div>
+        <div class="field">
+          <label for="description">Opis</label>
+          <textarea id="description" name="description" rows="3"></textarea>
+          <small class="error" data-error-for="description"></small>
+        </div>
+        </div>
+
+        <!-- drugi deo -->
+        <div style="display: inline-flex;">
+        <div class="field">
+          <label for="category">Kategorija</label>
+          <select id="category" name="category">
+            <option value="">Izaberite...</option>
+            <option value="Frontend">Frontend</option>
+            <option value="Backend">Backend</option>
+            <option value="UI/UX">UI/UX</option>
+          </select>
+          <small class="error" data-error-for="category"></small>
+        </div>
+        <div class="field">
+          <label for="priority">Prioritet</label>
+          <select id="priority" name="priority">
+            <option value="">Izaberite...</option>
+            <option value="Nizak">Nizak</option>
+            <option value="Srednji">Srednji</option>
+            <option value="Visok">Visok</option>
+          </select>
+          <small class="error" data-error-for="priority"></small>
+        </div>
+        </div>
+
+        <button type="submit">Dodaj zadatak</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

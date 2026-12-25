@@ -1,0 +1,112 @@
+@import url("https://fonts.googleapis.com/css2?family=Allura&family=Luckiest+Guy&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap");
+
+* {
+  font-family: "Open Sans", sans-serif;
+}
+body {
+  background-color: lightgray;
+}
+h1 {
+  background-color: blue;
+  color: white;
+  border-radius: 2vh;
+  padding: 2vh;
+}
+
+.stats {
+  display: flex;
+  color: blue;
+  font-size: 2vh;
+}
+.stat {
+  width: 8vw;
+  flex-direction: column;
+  margin: 2vh;
+  border: 2px solid black;
+  border-radius: 2vh;
+  padding: 2vh;
+  background-color: white;
+}
+
+.filters {
+  display: flex;
+  border: 2px solid black;
+  border-radius: 2vh;
+  align-items: center;
+  justify-content: center;
+  flex: 0.9;
+  text-align: center;
+  background-color: white;
+}
+
+.filters .field {
+  margin: 3vh;
+}
+
+.prviRed {
+  display: flex;
+}
+
+#noviZad {
+  background-color: white;
+  border: 2px solid black;
+  border-radius: 2vh;
+  margin: 2vh;
+}
+#task-form {
+  color: blue;
+  margin: 2vh;
+}
+#task-form button {
+  padding: 1vh;
+  border: 1px solid black;
+  border-radius: 1vh;
+  background-color: lightblue;
+  color: blue;
+}
+
+/* RESPONZIVNOST */
+
+/* telefon */
+@media (max-width: 768px) {
+  .prviRed {
+    display: table;
+    margin: 0 auto;
+  }
+  .stats {
+    display: table;
+    margin: 0 auto;
+    font-size: 20px;
+  }
+  .stat {
+    width: 80%;
+    text-align: center;
+  }
+
+  .filters {
+    display: table;
+    margin: 0 auto;
+  }
+}
+
+/* tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .prviRed {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .stats {
+    display: flex;
+    width: 100%;
+  }
+  .stat {
+    width: 80%;
+    text-align: center;
+  }
+
+  .filters {
+    display: table;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,15 @@
+# Okruženje i tajne
+.env
+
+# Zavisnosti
+node_modules/
+vendor/
+
+# Editori i sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logovi
+*.log

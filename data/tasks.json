@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "Implementacija responzivne navigacije",
+    "description": "Kreirati pristupačan meni koji se prilagođava mobilnim ekranima.",
+    "category": "Frontend",
+    "priority": "Visok",
+    "status": "U toku"
+  },
+  {
+    "id": 2,
+    "title": "REST API za autentifikaciju",
+    "description": "Napraviti prijavu i odjavu korisnika sa bezbednim čuvanjem lozinki.",
+    "category": "Backend",
+    "priority": "Visok",
+    "status": "U toku"
+  },
+  {
+    "id": 3,
+    "title": "Redizajn početne stranice",
+    "description": "Osvežiti vizuelni identitet i uskladiti boje i tipografiju sa brendom.",
+    "category": "UI/UX",
+    "priority": "Srednji",
+    "status": "Završeno"
+  },
+  {
+    "id": 4,
+    "title": "Optimizacija SQL upita",
+    "description": "Dodati indekse i ubrzati izveštaje koji se sporo učitavaju.",
+    "category": "Backend",
+    "priority": "Srednji",
+    "status": "Završeno"
+  },
+  {
+    "id": 5,
+    "title": "Animacije kartica pri prelasku miša",
+    "description": "Suptilne tranzicije koje ne ometaju čitljivost sadržaja.",
+    "category": "Frontend",
+    "priority": "Nizak",
+    "status": "U toku"
+  },
+  {
+    "id": 6,
+    "title": "Provera unosa: <b>podebljano</b> & \"navodnici\"",
+    "description": "Zapis sa posebnim znacima: <i>kurziv</i> i <script>1</script> moraju da se prikažu kao običan tekst.",
+    "category": "UI/UX",
+    "priority": "Nizak",
+    "status": "U toku"
+  }
+]
